@@ -1,9 +1,9 @@
 # NieR Gestalt — iOS & iPadOS Port (Apple Silicon / Metal)
 
-[![Platform](https://shields.io)](https://apple.com)
-[![Architecture](https://shields.io)](https://apple.com)
-[![Graphics](https://shields.io)](https://github.com)
-[![License: GPL v3](https://shields.io)](LICENSE)
+[![Platform](https://img.shields.io/badge/Platform-iOS_&_iPadOS_16+-000000?logo=apple)](https://apple.com)
+[![Architecture](https://img.shields.io/badge/Arch-ARM64_Apple_Silicon-blue)](https://apple.com)
+[![Graphics](https://img.shields.io/badge/Graphics-Metal_via_MoltenVK-orange)](https://github.com)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-green.svg)](LICENSE)
 
 An unofficial, native **iOS and iPadOS (ARM64)** port of **NieR Gestalt (Xbox 360)** powered by **static recompilation** (**ReXGlue** + **ReNut**). The original Xbox 360 PowerPC executable is translated directly into native ARM64 machine code, while Direct3D 9 / Xenos GPU commands are rendered natively on Apple Silicon via **Vulkan → MoltenVK → Metal** at up to **60 FPS**.
 
