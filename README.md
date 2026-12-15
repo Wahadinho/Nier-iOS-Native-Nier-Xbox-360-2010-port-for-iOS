@@ -1,3 +1,10 @@
+> **⚠️ PROJECT PAUSED / ON HOLD**
+>
+> Development on this iOS port is currently suspended. While the game boots and runs at 60 FPS in early areas, runtime Xbox 360-to-Metal shader compilation via MoltenVK still causes intermittent driver freezes during combat and boss encounters.
+>
+> The repository is archived as-is for reference. Feel free to fork or build upon the existing patches.
+
+
 # NieR Gestalt — iOS & iPadOS Port (Apple Silicon / Metal)
 
 [![Platform](https://img.shields.io/badge/Platform-iOS_&_iPadOS_16+-000000?logo=apple)](https://apple.com)
